@@ -1,6 +1,6 @@
 {
   "workspace": "O2Inc",
-  "gerado_em": "2026-12-10T01:20:42.230758",
+  "gerado_em": "2026-12-10T08:45:47.581999",
   "dados": {
     "2026": {
       "10": {
@@ -823,7 +823,7 @@
           "ano": "2026",
           "mes": "06",
           "colaborador": "raissa.daros",
-          "etapa": "2. Execução do Diagnóstico 360°",
+          "etapa": "Sem etapa",
           "horas": 1.0
         },
         {
@@ -832,7 +832,7 @@
           "ano": "2026",
           "mes": "06",
           "colaborador": "raissa.daros",
-          "etapa": "3. Apresentação do Estágio Estratégico",
+          "etapa": "Sem etapa",
           "horas": 1.0
         },
         {
@@ -841,7 +841,7 @@
           "ano": "2026",
           "mes": "06",
           "colaborador": "raissa.daros",
-          "etapa": "4. Envio da Lista de Documentação e Atualização da Documentação",
+          "etapa": "Sem etapa",
           "horas": 1.5
         },
         {
@@ -850,7 +850,7 @@
           "ano": "2026",
           "mes": "06",
           "colaborador": "raissa.daros",
-          "etapa": "4. Envio da Lista de Documentação e Atualização da Documentação",
+          "etapa": "Sem etapa",
           "horas": 0.5
         },
         {
@@ -859,7 +859,7 @@
           "ano": "2026",
           "mes": "07",
           "colaborador": "raissa.daros",
-          "etapa": "5. Apresentação Diagnóstico 360°",
+          "etapa": "Sem etapa",
           "horas": 3.5
         },
         {
@@ -868,7 +868,7 @@
           "ano": "2026",
           "mes": "07",
           "colaborador": "mariana.luz",
-          "etapa": "5. Apresentação Diagnóstico 360°",
+          "etapa": "Sem etapa",
           "horas": 1.5
         },
         {
@@ -877,7 +877,7 @@
           "ano": "2026",
           "mes": "07",
           "colaborador": "raissa.daros",
-          "etapa": "4. Envio da Lista de Documentação e Atualização da Documentação",
+          "etapa": "Sem etapa",
           "horas": 2.0
         },
         {
@@ -886,7 +886,7 @@
           "ano": "2026",
           "mes": "07",
           "colaborador": "raissa.daros",
-          "etapa": "9. Trabalhos Internos",
+          "etapa": "Sem etapa",
           "horas": 5.0
         },
         {
@@ -895,7 +895,7 @@
           "ano": "2026",
           "mes": "08",
           "colaborador": "raissa.daros",
-          "etapa": "9. Trabalhos Internos",
+          "etapa": "Sem etapa",
           "horas": 3.0
         },
         {
@@ -904,7 +904,7 @@
           "ano": "2026",
           "mes": "08",
           "colaborador": "raissa.daros",
-          "etapa": "9. Trabalhos Internos",
+          "etapa": "Sem etapa",
           "horas": 9.0
         },
         {
@@ -913,7 +913,7 @@
           "ano": "2026",
           "mes": "08",
           "colaborador": "raissa.daros",
-          "etapa": "9. Trabalhos Internos",
+          "etapa": "Sem etapa",
           "horas": 8.0
         },
         {
@@ -922,7 +922,7 @@
           "ano": "2026",
           "mes": "08",
           "colaborador": "raissa.daros",
-          "etapa": "9. Trabalhos Internos",
+          "etapa": "Sem etapa",
           "horas": 5.0
         },
         {
@@ -931,7 +931,7 @@
           "ano": "2026",
           "mes": "08",
           "colaborador": "raissa.daros",
-          "etapa": "6. Reunião de acompanhamento das entregas",
+          "etapa": "Sem etapa",
           "horas": 3.06
         },
         {
@@ -940,7 +940,7 @@
           "ano": "2026",
           "mes": "09",
           "colaborador": "raissa.daros",
-          "etapa": "9. Trabalhos Internos",
+          "etapa": "Sem etapa",
           "horas": 4.0
         },
         {
@@ -949,7 +949,7 @@
           "ano": "2026",
           "mes": "10",
           "colaborador": "raissa.daros",
-          "etapa": "8. Entregas",
+          "etapa": "Sem etapa",
           "horas": 3.0
         },
         {
@@ -958,17 +958,8 @@
           "ano": "2026",
           "mes": "10",
           "colaborador": "raissa.daros",
-          "etapa": "6. Reunião de acompanhamento das entregas",
-          "horas": 4.5
-        },
-        {
-          "semana": "2026-10-12",
-          "semana_label": "12/10 – 16/10",
-          "ano": "2026",
-          "mes": "10",
-          "colaborador": "raissa.daros",
-          "etapa": "4. Envio da Lista de Documentação e Atualização da Documentação",
-          "horas": 1.0
+          "etapa": "Sem etapa",
+          "horas": 5.5
         }
       ]
     },
@@ -1067,7 +1058,7 @@
           "ano": "2026",
           "mes": "06",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "1. Kick Off",
           "horas": 0.5
         },
         {
@@ -1075,17 +1066,35 @@
           "semana_label": "08/06 – 12/06",
           "ano": "2026",
           "mes": "06",
-          "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
-          "horas": 2.0
+          "colaborador": "mariana.luz",
+          "etapa": "1. Kick Off",
+          "horas": 1.0
         },
         {
           "semana": "2026-06-08",
           "semana_label": "08/06 – 12/06",
           "ano": "2026",
           "mes": "06",
+          "colaborador": "raissa.daros",
+          "etapa": "2. Execução do Diagnóstico 360°",
+          "horas": 1.0
+        },
+        {
+          "semana": "2026-06-08",
+          "semana_label": "08/06 – 12/06",
+          "ano": "2026",
+          "mes": "06",
+          "colaborador": "raissa.daros",
+          "etapa": "1. Kick Off",
+          "horas": 1.0
+        },
+        {
+          "semana": "2026-06-15",
+          "semana_label": "15/06 – 19/06",
+          "ano": "2026",
+          "mes": "06",
           "colaborador": "mariana.luz",
-          "etapa": "Sem etapa",
+          "etapa": "9. Reuniões com time de Setup",
           "horas": 1.0
         },
         {
@@ -1094,16 +1103,16 @@
           "ano": "2026",
           "mes": "06",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
-          "horas": 2.0
+          "etapa": "9. Reuniões com time de Setup",
+          "horas": 1.0
         },
         {
           "semana": "2026-06-15",
           "semana_label": "15/06 – 19/06",
           "ano": "2026",
           "mes": "06",
-          "colaborador": "mariana.luz",
-          "etapa": "Sem etapa",
+          "colaborador": "raissa.daros",
+          "etapa": "2. Execução do Diagnóstico 360°",
           "horas": 1.0
         },
         {
@@ -1112,8 +1121,17 @@
           "ano": "2026",
           "mes": "06",
           "colaborador": "mariana.luz",
-          "etapa": "Sem etapa",
-          "horas": 2.0
+          "etapa": "Set Up",
+          "horas": 1.0
+        },
+        {
+          "semana": "2026-06-22",
+          "semana_label": "22/06 – 26/06",
+          "ano": "2026",
+          "mes": "06",
+          "colaborador": "mariana.luz",
+          "etapa": "3. Apresentação do Estágio Estratégico",
+          "horas": 1.0
         },
         {
           "semana": "2026-06-29",
@@ -1121,7 +1139,7 @@
           "ano": "2026",
           "mes": "07",
           "colaborador": "mariana.luz",
-          "etapa": "Sem etapa",
+          "etapa": "Set Up",
           "horas": 1.0
         },
         {
@@ -1130,7 +1148,7 @@
           "ano": "2026",
           "mes": "07",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "9. Reuniões com time de Setup",
           "horas": 1.0
         },
         {
@@ -1139,7 +1157,7 @@
           "ano": "2026",
           "mes": "07",
           "colaborador": "mariana.luz",
-          "etapa": "Sem etapa",
+          "etapa": "9. Reuniões com time de Setup",
           "horas": 1.0
         },
         {
@@ -1148,7 +1166,7 @@
           "ano": "2026",
           "mes": "07",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "9. Reuniões com time de Setup",
           "horas": 1.0
         },
         {
@@ -1157,7 +1175,7 @@
           "ano": "2026",
           "mes": "08",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "Set Up",
           "horas": 1.0
         },
         {
@@ -1166,7 +1184,7 @@
           "ano": "2026",
           "mes": "08",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "9. Reuniões com time de Setup",
           "horas": 1.0
         },
         {
@@ -1175,7 +1193,7 @@
           "ano": "2026",
           "mes": "08",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "5. Apresentação Diagnóstico 360°",
           "horas": 23.0
         }
       ]
