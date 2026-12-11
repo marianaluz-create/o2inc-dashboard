@@ -1,6 +1,6 @@
 {
   "workspace": "O2Inc",
-  "gerado_em": "2026-12-10T08:45:47.581999",
+  "gerado_em": "2026-12-11T04:14:43.639839",
   "dados": {
     "2026": {
       "10": {
@@ -823,7 +823,7 @@
           "ano": "2026",
           "mes": "06",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "2. Execução do Diagnóstico 360°",
           "horas": 1.0
         },
         {
@@ -832,7 +832,7 @@
           "ano": "2026",
           "mes": "06",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "3. Apresentação do Estágio Estratégico",
           "horas": 1.0
         },
         {
@@ -841,7 +841,7 @@
           "ano": "2026",
           "mes": "06",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "4. Envio da Lista de Documentação e Atualização da Documentação",
           "horas": 1.5
         },
         {
@@ -850,7 +850,7 @@
           "ano": "2026",
           "mes": "06",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "4. Envio da Lista de Documentação e Atualização da Documentação",
           "horas": 0.5
         },
         {
@@ -859,7 +859,7 @@
           "ano": "2026",
           "mes": "07",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "5. Apresentação Diagnóstico 360°",
           "horas": 3.5
         },
         {
@@ -868,7 +868,7 @@
           "ano": "2026",
           "mes": "07",
           "colaborador": "mariana.luz",
-          "etapa": "Sem etapa",
+          "etapa": "5. Apresentação Diagnóstico 360°",
           "horas": 1.5
         },
         {
@@ -877,7 +877,7 @@
           "ano": "2026",
           "mes": "07",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "4. Envio da Lista de Documentação e Atualização da Documentação",
           "horas": 2.0
         },
         {
@@ -886,7 +886,7 @@
           "ano": "2026",
           "mes": "07",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "9. Trabalhos Internos",
           "horas": 5.0
         },
         {
@@ -895,7 +895,7 @@
           "ano": "2026",
           "mes": "08",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "9. Trabalhos Internos",
           "horas": 3.0
         },
         {
@@ -904,7 +904,7 @@
           "ano": "2026",
           "mes": "08",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "9. Trabalhos Internos",
           "horas": 9.0
         },
         {
@@ -913,7 +913,7 @@
           "ano": "2026",
           "mes": "08",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "9. Trabalhos Internos",
           "horas": 8.0
         },
         {
@@ -922,7 +922,7 @@
           "ano": "2026",
           "mes": "08",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "9. Trabalhos Internos",
           "horas": 5.0
         },
         {
@@ -931,7 +931,7 @@
           "ano": "2026",
           "mes": "08",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "6. Reunião de acompanhamento das entregas",
           "horas": 3.06
         },
         {
@@ -940,7 +940,7 @@
           "ano": "2026",
           "mes": "09",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "9. Trabalhos Internos",
           "horas": 4.0
         },
         {
@@ -949,7 +949,7 @@
           "ano": "2026",
           "mes": "10",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "8. Entregas",
           "horas": 3.0
         },
         {
@@ -958,8 +958,17 @@
           "ano": "2026",
           "mes": "10",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
-          "horas": 5.5
+          "etapa": "6. Reunião de acompanhamento das entregas",
+          "horas": 4.5
+        },
+        {
+          "semana": "2026-10-12",
+          "semana_label": "12/10 – 16/10",
+          "ano": "2026",
+          "mes": "10",
+          "colaborador": "raissa.daros",
+          "etapa": "4. Envio da Lista de Documentação e Atualização da Documentação",
+          "horas": 1.0
         }
       ]
     },
@@ -1651,17 +1660,8 @@
           "ano": "2026",
           "mes": "08",
           "colaborador": "raissa.daros",
-          "etapa": "2. Envio da Lista de Documentos",
-          "horas": 2.0
-        },
-        {
-          "semana": "2026-08-03",
-          "semana_label": "03/08 – 07/08",
-          "ano": "2026",
-          "mes": "08",
-          "colaborador": "raissa.daros",
-          "etapa": "1. Kickoff",
-          "horas": 1.0
+          "etapa": "Sem etapa",
+          "horas": 3.0
         },
         {
           "semana": "2026-08-10",
@@ -1669,7 +1669,7 @@
           "ano": "2026",
           "mes": "08",
           "colaborador": "raissa.daros",
-          "etapa": "3. Diagnóstico e Dúvidas",
+          "etapa": "Sem etapa",
           "horas": 3.0
         },
         {
@@ -1678,7 +1678,7 @@
           "ano": "2026",
           "mes": "08",
           "colaborador": "raissa.daros",
-          "etapa": "4. Validação do Plano de Contas",
+          "etapa": "Sem etapa",
           "horas": 4.0
         },
         {
@@ -1687,7 +1687,7 @@
           "ano": "2026",
           "mes": "09",
           "colaborador": "raissa.daros",
-          "etapa": "6. Treinamento do Time Interno",
+          "etapa": "Sem etapa",
           "horas": 2.0
         },
         {
@@ -1696,7 +1696,7 @@
           "ano": "2026",
           "mes": "10",
           "colaborador": "raissa.daros",
-          "etapa": "3. Diagnóstico e Dúvidas",
+          "etapa": "Sem etapa",
           "horas": 2.0
         },
         {
@@ -1705,17 +1705,8 @@
           "ano": "2026",
           "mes": "10",
           "colaborador": "raissa.daros",
-          "etapa": "6. Treinamento do Time Interno",
-          "horas": 6.0
-        },
-        {
-          "semana": "2026-10-12",
-          "semana_label": "12/10 – 16/10",
-          "ano": "2026",
-          "mes": "10",
-          "colaborador": "raissa.daros",
-          "etapa": "7. Acompanhamento e Suporte",
-          "horas": 3.0
+          "etapa": "Sem etapa",
+          "horas": 9.0
         }
       ]
     },
