@@ -1,6 +1,6 @@
 {
   "workspace": "O2Inc",
-  "gerado_em": "2026-12-15T08:22:34.143409",
+  "gerado_em": "2026-12-15T14:56:10.653371",
   "dados": {
     "2026": {
       "10": {
@@ -665,7 +665,7 @@
           "ano": "2026",
           "mes": "06",
           "colaborador": "raissa.daros",
-          "etapa": "1. Kick off",
+          "etapa": "Sem etapa",
           "horas": 1.0
         },
         {
@@ -674,7 +674,7 @@
           "ano": "2026",
           "mes": "06",
           "colaborador": "mariana.luz",
-          "etapa": "1. Kick off",
+          "etapa": "Sem etapa",
           "horas": 2.0
         },
         {
@@ -683,7 +683,7 @@
           "ano": "2026",
           "mes": "06",
           "colaborador": "raissa.daros",
-          "etapa": "1. Kick off",
+          "etapa": "Sem etapa",
           "horas": 1.0
         },
         {
@@ -692,7 +692,7 @@
           "ano": "2026",
           "mes": "06",
           "colaborador": "mariana.luz",
-          "etapa": "6. Organização",
+          "etapa": "Sem etapa",
           "horas": 1.0
         },
         {
@@ -701,7 +701,7 @@
           "ano": "2026",
           "mes": "06",
           "colaborador": "raissa.daros",
-          "etapa": "3. Modelagem Financeira",
+          "etapa": "Sem etapa",
           "horas": 1.0
         },
         {
@@ -710,7 +710,7 @@
           "ano": "2026",
           "mes": "06",
           "colaborador": "mariana.luz",
-          "etapa": "3. Modelagem Financeira",
+          "etapa": "Sem etapa",
           "horas": 1.0
         },
         {
@@ -728,8 +728,17 @@
           "ano": "2026",
           "mes": "07",
           "colaborador": "mariana.luz",
-          "etapa": "3. Modelagem Financeira",
+          "etapa": "Sem etapa",
           "horas": 2.0
+        },
+        {
+          "semana": "2026-07-13",
+          "semana_label": "13/07 – 17/07",
+          "ano": "2026",
+          "mes": "07",
+          "colaborador": "mariana.luz",
+          "etapa": "Sem etapa",
+          "horas": 14.5
         },
         {
           "semana": "2026-07-13",
@@ -745,45 +754,9 @@
           "semana_label": "13/07 – 17/07",
           "ano": "2026",
           "mes": "07",
-          "colaborador": "mariana.luz",
-          "etapa": "3. Modelagem Financeira",
-          "horas": 12.5
-        },
-        {
-          "semana": "2026-07-13",
-          "semana_label": "13/07 – 17/07",
-          "ano": "2026",
-          "mes": "07",
           "colaborador": "raissa.daros",
-          "etapa": "5. Apresentação para o Cliente",
-          "horas": 3.0
-        },
-        {
-          "semana": "2026-07-13",
-          "semana_label": "13/07 – 17/07",
-          "ano": "2026",
-          "mes": "07",
-          "colaborador": "mariana.luz",
-          "etapa": "6. Organização",
-          "horas": 1.0
-        },
-        {
-          "semana": "2026-07-13",
-          "semana_label": "13/07 – 17/07",
-          "ano": "2026",
-          "mes": "07",
-          "colaborador": "mariana.luz",
-          "etapa": "5. Apresentação para o Cliente",
-          "horas": 1.0
-        },
-        {
-          "semana": "2026-07-13",
-          "semana_label": "13/07 – 17/07",
-          "ano": "2026",
-          "mes": "07",
-          "colaborador": "raissa.daros",
-          "etapa": "6. Organização",
-          "horas": 1.0
+          "etapa": "Sem etapa",
+          "horas": 4.0
         }
       ]
     },
@@ -823,7 +796,7 @@
           "ano": "2026",
           "mes": "06",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "2. Execução do Diagnóstico 360°",
           "horas": 1.0
         },
         {
@@ -832,7 +805,7 @@
           "ano": "2026",
           "mes": "06",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "3. Apresentação do Estágio Estratégico",
           "horas": 1.0
         },
         {
@@ -841,7 +814,7 @@
           "ano": "2026",
           "mes": "06",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "4. Envio da Lista de Documentação e Atualização da Documentação",
           "horas": 1.5
         },
         {
@@ -850,7 +823,7 @@
           "ano": "2026",
           "mes": "06",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "4. Envio da Lista de Documentação e Atualização da Documentação",
           "horas": 0.5
         },
         {
@@ -859,7 +832,7 @@
           "ano": "2026",
           "mes": "07",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "5. Apresentação Diagnóstico 360°",
           "horas": 3.5
         },
         {
@@ -868,7 +841,7 @@
           "ano": "2026",
           "mes": "07",
           "colaborador": "mariana.luz",
-          "etapa": "Sem etapa",
+          "etapa": "5. Apresentação Diagnóstico 360°",
           "horas": 1.5
         },
         {
@@ -877,7 +850,7 @@
           "ano": "2026",
           "mes": "07",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "4. Envio da Lista de Documentação e Atualização da Documentação",
           "horas": 2.0
         },
         {
@@ -886,7 +859,7 @@
           "ano": "2026",
           "mes": "07",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "9. Trabalhos Internos",
           "horas": 5.0
         },
         {
@@ -895,7 +868,7 @@
           "ano": "2026",
           "mes": "08",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "9. Trabalhos Internos",
           "horas": 3.0
         },
         {
@@ -904,7 +877,7 @@
           "ano": "2026",
           "mes": "08",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "9. Trabalhos Internos",
           "horas": 9.0
         },
         {
@@ -913,7 +886,7 @@
           "ano": "2026",
           "mes": "08",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "9. Trabalhos Internos",
           "horas": 8.0
         },
         {
@@ -922,7 +895,7 @@
           "ano": "2026",
           "mes": "08",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "9. Trabalhos Internos",
           "horas": 5.0
         },
         {
@@ -931,7 +904,7 @@
           "ano": "2026",
           "mes": "08",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "6. Reunião de acompanhamento das entregas",
           "horas": 3.06
         },
         {
@@ -940,7 +913,7 @@
           "ano": "2026",
           "mes": "09",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "9. Trabalhos Internos",
           "horas": 4.0
         },
         {
@@ -949,7 +922,7 @@
           "ano": "2026",
           "mes": "10",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
+          "etapa": "8. Entregas",
           "horas": 3.0
         },
         {
@@ -958,8 +931,17 @@
           "ano": "2026",
           "mes": "10",
           "colaborador": "raissa.daros",
-          "etapa": "Sem etapa",
-          "horas": 5.5
+          "etapa": "6. Reunião de acompanhamento das entregas",
+          "horas": 4.5
+        },
+        {
+          "semana": "2026-10-12",
+          "semana_label": "12/10 – 16/10",
+          "ano": "2026",
+          "mes": "10",
+          "colaborador": "raissa.daros",
+          "etapa": "4. Envio da Lista de Documentação e Atualização da Documentação",
+          "horas": 1.0
         }
       ]
     },
